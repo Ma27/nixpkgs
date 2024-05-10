@@ -1188,7 +1188,8 @@ let
 
         MODULE_COMPRESS = whenAtLeast "6.12" yes;
         MODULE_COMPRESS_ALL = whenAtLeast "6.12" yes;
-        MODULE_COMPRESS_XZ = yes;
+        MODULE_COMPRESS_XZ = no;
+        MODULE_COMPRESS_ZSTD = yes;
         MODULE_DECOMPRESS = yes;
 
         SYSVIPC = yes; # System-V IPC
