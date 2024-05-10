@@ -423,6 +423,10 @@ lib.makeOverridable (
       fi
     '';
 
+    preInstall = ''
+      export ZSTD_CLEVEL=19
+    '';
+
     postInstall = ''
       # Keep some extra files.
       shopt -s extglob
